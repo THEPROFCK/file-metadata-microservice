@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>File Metadata Microservice</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>📂 File Metadata Microservice</h1>
+  <div class="container">
+    <form action="/api/fileanalyse" method="post" enctype="multipart/form-data">
+      <label for="upfile">Choose a file:</label>
+      <input id="upfile" type="file" name="upfile" required />
+      <button type="submit">Upload</button>
+    </form>
+  </div>
+</body>
+</html>
